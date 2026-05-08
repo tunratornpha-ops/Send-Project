@@ -4,7 +4,7 @@ import artistImage from '../assets/Gemini_Generated_Image_adel1radel1radel.png'
 export const Body = () => {
     return (
         <div
-            className='h-screen w-screen bg-cover bg-center bg-no-repeat flex flex-col justify-center items-center relative '
+            className='h-180 w-full bg-cover bg-center bg-no-repeat flex flex-col justify-center items-center relative '
             style={{ backgroundImage: `url(${artistImage})` }}>
             {/* เพิ่ม Overlay สีดำจางๆ เพื่อให้ข้อความอ่านง่ายขึ้น (ถ้าต้องการ) */}
             <div className='absolute inset-0 bg-black/60'></div>

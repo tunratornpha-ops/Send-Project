@@ -1,15 +1,119 @@
 @import 'tailwindcss';
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+DE+SAS:wght@100..400&display=swap');
+
+.playwrite-de-sas {
+  font-family: "Playwrite DE SAS", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
 
 
 .playfair-display-400 {
-    font-family: "Playfair Display", serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .bg-mixed-vibrant {
-    background-color: #0a0a0a;
-    background-image: linear-gradient(135deg, #EDE2DF 0%, #e6e3e3 100%);
+  background-color: #0a0a0a;
+  background-image: linear-gradient(135deg, #EDE2DF 0%, #e6e3e3 100%);
 }
+
+.scroll {
+
+  overflow-x: scroll;
+  overflow-y: hidden;
+  white-space: nowrap;
+  padding-bottom: 50px;
+
+  /* เสริมให้เลื่อนลื่น */
+  scroll-behavior: smooth;
+}
+
+/* ขนาด scrollbar */
+.scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+/* track (พื้นหลังของ bar) */
+.scroll::-webkit-scrollbar-track {
+  background: transparent;
+  /* 👈 ตัวนี้ทำให้ scrollbar “สั้นลง” */
+}
+
+/* ตัวเลื่อน (thumb) */
+.scroll::-webkit-scrollbar-thumb {
+  background: #999;
+  border-radius: 10px;
+}
+
+.scroll::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}
+
+/* กล่องหลักของ dropdown */
+.dropdown {
+  position: relative;
+  /* สำคัญ: ใช้เป็นจุดอ้างอิงให้ menu ลอย */
+  display: inline-block;
+}
+
+/* กล่องเมนู dropdown */
+.dropdown-menu {
+  position: absolute;
+  /* ทำให้ลอยออกจาก layout ปกติ */
+  top: 120%;
+  /* เลื่อนลงจากปุ่ม */
+  right: 10;
+  /* ชิดขวา */
+  z-index: 50;
+
+  background: white;
+  color: black;
+  min-width: 200px;
+
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+
+  /* 👇 ซ่อนก่อน */
+  opacity: 0;
+  /* โปร่งใส */
+  visibility: hidden;
+  /* ไม่ให้คลิกโดน */
+  transform: translateY(10px);
+  /* ขยับลงนิดนึง */
+
+  transition: all 0.3s ease;
+  /* animation */
+}
+
+/* item แต่ละอัน */
+.dropdown-menu a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+/* hover item */
+.dropdown-menu a:hover {
+  background: #f5f5f5;
+}
+
+/* 👇 เมื่อ hover ที่ dropdown */
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  /* แสดง */
+  visibility: visible;
+  transform: translateY(0);
+  /* เลื่อนขึ้นมานิดให้เนียน */
+}
+
+.html, body {
+  margin: 0;
+  padding: 0;
+ overflow: auto;
+}
+
